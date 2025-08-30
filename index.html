@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css">
+    <title>Practica DOM</title>
+</head>
+
+<body>
+
+
+    <form id="form-login" class="form-login" action="">
+        <h2>Iniciar Sesión</h2>
+
+        <div>
+            <label for="">Usuario</label>
+            <input type="text">
+        </div>
+        <div>
+            <label for="">Contraseña</label>
+            <input type="text">
+        </div>
+
+        <span onclick="mostrarRegistro()"> ¿No tienes una cuenta ? Registrate</span>
+    </form>
+
+    <form id="form-registro" class="form-registro" action="">
+        <h2>Registrar Usuario</h2>
+
+        <div>
+            <label for="">Usuario</label>
+            <input type="text">
+        </div>
+        <div>
+            <label for="">Contraseña</label>
+            <input type="text">
+        </div>
+        <div>
+            <label for="">Correo electronico</label>
+            <input type="text">
+        </div>
+        <div>
+            <label for="">Nombre</label>
+            <input type="text">
+        </div>
+        <span onclick="mostrarLogin()"> ¿Ya tienes una cuenta? Iniciar Sesión</span>
+
+    </form>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>
